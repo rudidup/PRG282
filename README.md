@@ -6,11 +6,11 @@ A modular Windows Forms application built in C# to manage, validate, and report 
 
 ## User Interface
 <p align="center">
-  <img src="./PRG282-One-Kick-Heroes-Academy/images/Home.png" alt="Interface1" width="600"/>
+  <img src="./images/Home.png" alt="Interface1" width="600"/>
 </p>
 
 <p align="center">
-  <img src="./PRG282-One-Kick-Heroes-Academy/images/Dashboard.png" alt="Interface2" width="600"/>
+  <img src="./images/Dashboard.png" alt="Interface2" width="600"/>
 </p>
 
 
