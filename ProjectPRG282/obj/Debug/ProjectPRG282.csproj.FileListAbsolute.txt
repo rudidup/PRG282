@@ -1,0 +1,36 @@
+C:\Tim\Personal\Vending Machine\ProjectPRG282\bin\Debug\ProjectPRG282.exe.config
+C:\Tim\Personal\Vending Machine\ProjectPRG282\bin\Debug\ProjectPRG282.exe
+C:\Tim\Personal\Vending Machine\ProjectPRG282\bin\Debug\ProjectPRG282.pdb
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.AssemblyReference.cache
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.Form1.resources
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.Properties.Resources.resources
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.GenerateResource.cache
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.CoreCompileInputs.cache
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.exe
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.pdb
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.exe.config
+C:\Tim\Personal\Vending Machine\ProjectPRG282\obj\Debug\ProjectPRG282.presentationLayer.SummaryReport.resources
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\bin\Debug\ProjectPRG282.exe.config
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\bin\Debug\ProjectPRG282.exe
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\bin\Debug\ProjectPRG282.pdb
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.AssemblyReference.cache
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.exe.config
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.Form1.resources
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.presentationLayer.SummaryReport.resources
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.Properties.Resources.resources
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.GenerateResource.cache
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.CoreCompileInputs.cache
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.exe
+C:\Users\thear\Source\Repos\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.pdb
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\bin\Debug\ProjectPRG282.exe.config
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\bin\Debug\ProjectPRG282.exe
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\bin\Debug\ProjectPRG282.pdb
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.AssemblyReference.cache
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.exe.config
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.Form1.resources
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.presentationLayer.SummaryReport.resources
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.Properties.Resources.resources
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.GenerateResource.cache
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.csproj.CoreCompileInputs.cache
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.exe
+C:\Users\thear\OneDrive\Desktop\PRG282-One-Kick-Heroes-Academy\ProjectPRG282\obj\Debug\ProjectPRG282.pdb
