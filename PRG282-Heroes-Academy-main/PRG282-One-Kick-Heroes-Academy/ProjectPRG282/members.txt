@@ -1,6 +1,0 @@
-9;20;tim;flying;98;S;Finals Week
-10;28;tim;flying;40;C;Pop Quize
-4;28;joe;flying;90;S;Finals Week
-12;65;Josh;Heat Vision;98;S;Finals Week
-13;65;Josh;Heat Vision;98;S;Finals Week
-3;23;Tim;Flying;67;B;Midterm Madness
